@@ -23,15 +23,15 @@ As a golfer, It is hard to get an accurate handicap index. Right now, the handic
 Step 1: clone golf score tracker repo into your local machine:
 
 ```bash
-git clone https://github.com/Wess-Daugherty/golf-score-tracker-with-handicap.git
-cd golf-score-tracker-wtih-handicap
+git clone [https://github.com/Wess-Daugherty/golf-score-tracker-with-handicap.git](https://github.com/Wess-Daugherty/golf-score-tracker-with-handicap.git)
+cd golf-score-tracker-with-handicap
 ```
 
 Step 2a: if you are using the terminal, create a new directory and compile the java files - 
 ```bash
-mkdir -p {directory name}
+mkdir -p bin
 
-javac -d {directory name} src/**/*.java
+javac -d bin src/*.java
 ```
 
 Step 2b: if using IDE, open your desired IDE with java installed, and go to Select File > Open and choose the cloned folder. The files should now show up in your IDE.
@@ -40,7 +40,7 @@ Step 2b: if using IDE, open your desired IDE with java installed, and go to Sele
 
 Step 3a: if using the terminal, use bash command to run main file
 ```bash
-java -cp bin {main class name}
+java -cp bin main
 ```
 Step 3b: if using IDE, navigate to main file and run like any other java file.
 
