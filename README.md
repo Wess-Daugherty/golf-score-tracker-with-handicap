@@ -8,15 +8,15 @@ As a golfer, It is hard to get an accurate handicap index. Right now, the handic
 
 ## How It Works
 
-- Gets score input from user and saves it to a file
-- Finds courses in a database of over 30,000 courses and saves used courses for later use
-- Calculates the golfer's handicap index using previously saved scores and courses.
+- User adds a course to the program using its name, course rating, and slope rating.
+- User adds a score using a course previously added, creates score differential using course rating and slope (differential is used to create handicap)
+- Calculates the golfer's handicap index using the last 20 rounds played and their corresponding differentials.
 
 ## Tech Stack
 
 - **Language:** Java
 - **Libraries:** N/A
-- **External tools:** OpenGolfAPI
+- **External tools:** N/A
 
 ## Setup
 
@@ -49,6 +49,7 @@ Step 3b: if using IDE, navigate to main file and run like any other java file.
 Features you haven't built yet but plan to (pull these from your
 "Schedule" quadrant in the Eisenhower Matrix).
 
+- [x] Create easy saving of courses to a file
 - [ ] Add GUI for simple and user-friendly usage of the app
 - [ ] Add ability to add hole-by-hole tracking of score
 - [ ] Add satellite or graphical representation of each hole
