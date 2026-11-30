@@ -1,27 +1,35 @@
-import java.util.ArrayList;
 public class Course {
-    private static ArrayList<Course> courses = new ArrayList<>();
     private String name;
-    private int slope;
     private int slopeRating;
-    private int scoreDiff;  // actual value put into list of last 20 rounds
+    private double courseRating;
 
-    public Course(String name, int slope, int slopeRating) {
+    public Course(String name, int slopeRating, double courseRating) {
         this.name = name;
-        this.slope = slope;
         this.slopeRating = slopeRating;
+        this.courseRating = courseRating;
     }
 
     public String getName() {
         return this.name;
     }
-    public int getSlope() {
-        return this.slope;
-    }
+
     public int getSlopeRating() {
         return this.slopeRating;
     }
-    public ArrayList<Course> getCourses() {
-        return courses;
+
+    public double getCourseRating() {
+        return this.courseRating;
+    }
+
+    public double differential(int score) {
+        if (slopeRating <= 0) {
+            return 0.0;
+        }
+        return (113.0 / slopeRating) * (score - courseRating);
+    }
+
+    @Override
+    public String toString() {
+        return name + " (slope " + slopeRating + ", rating " + courseRating + ")";
     }
 }
